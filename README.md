@@ -1,8 +1,15 @@
 # YT Video para Kodi
 
-[English](README.md)
+<p align="center">
+  <img src="img/icon.png" alt="YT Video" width="400">
+</p>
 
 YouTube en Kodi: suscripciones, canales, listas, ver más tarde, historial, recomendados y búsqueda.
+
+## Reproducción
+Los vídeos se reproducen a través de la versión sin cookies de YouTube: cada enlace `youtube.com/watch?v=ID` se convierte en `youtube-nocookie.com/embed/ID` antes de pasarlo a yt-dlp. Si activas «Usar mi cuenta al reproducir», se envían las cookies de tu sesión.
+
+Con el vídeo en marcha, la resolución se cambia en los ajustes de vídeo de Kodi (pista de vídeo).
 
 ## Requisitos
 - Kodi 20 o superior
