@@ -36,5 +36,3 @@ Al pulsar un vídeo de una lista se reproduce la lista desde ahí, y el siguient
 Por defecto se pregunta al reproducir. En Ajustes → Reproducción se puede fijar una máxima; ahí están también códec, 60 fps y HDR.
 En el menú contextual de un vídeo está «Reproducir eligiendo calidad».
 H.264 llega normalmente hasta 1080p; 1440p y 4K van en VP9 o AV1.
- 
-Claude ha terminado la respuesta
